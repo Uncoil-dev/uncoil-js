@@ -48,6 +48,8 @@ Requires Node 20 or newer.
 
 3. Run your agent once. The trace shows up in the dashboard in seconds.
 
+No trace? Run `npx @uncoil.dev/sdk doctor` in your project folder. It checks your key, region and network, then sends a test trace.
+
 If Uncoil is unreachable, the SDK logs a warning and your agent keeps running.
 
 ## Docs
